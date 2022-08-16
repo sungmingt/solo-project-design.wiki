@@ -2,5 +2,5 @@
 
 <br><br><br>
 
-<img width="908" alt="과제 DB diagram 2" src="https://user-images.githubusercontent.com/95558880/184880680-1d8c7dd9-3d6f-4bf2-9e98-e70586e03fd8.png">
+<img width="892" alt="과제 DB diagram 4" src="https://user-images.githubusercontent.com/95558880/184881727-b8596947-e6ad-4f8b-ba8c-98f25a28d23f.png">
 
