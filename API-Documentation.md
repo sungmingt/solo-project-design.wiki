@@ -4,6 +4,8 @@
 
 
 ### 회원 전체 조회
+<img width="557" alt="화면 캡처 2022-08-17 150313" src="https://user-images.githubusercontent.com/95558880/185046042-e8a8e5bb-637e-468b-85ca-a1c609fb71d2.png">
+
 <img width="460" alt="과제 API 문서 1" src="https://user-images.githubusercontent.com/95558880/184880131-b2f1534a-2a0e-4cae-9c31-e83f66174f7d.png">
 <img width="452" alt="과제 API 문서 2" src="https://user-images.githubusercontent.com/95558880/184880141-27ec0cee-caff-4fef-b2c1-12d07f671811.png">
 
